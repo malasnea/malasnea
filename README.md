@@ -1,4 +1,5 @@
-## Hi there 👋
+ 
+
 
 <!--
 **malasnea/malasnea** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +15,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+### Hi there 👋
+
+My name is Vlad and I am a game developer with 15 years of professional experience in building web and mobile
+games. Throughout my career, I have participated in the creation of over 20 games, both as a software engineer and as a project manager.
+
+I enjoy creating performant and visually appealing web games, as well as exploring web development tooling and helping other engineers to be more productive by improving their Developer Experience. I often spend an inexcusable amount of time creating scripts and tools for automation.
+
+[Telegram](https://t.me/vforsh)
